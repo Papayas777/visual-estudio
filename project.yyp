@@ -1,0 +1,45 @@
+{
+  "resourceType": "GMProject",
+  "resourceVersion": "1.0",
+  "name": "Deltarune Echoes",
+  "AudioGroups": [
+    {
+      "resourceType": "GMAudioGroup",
+      "resourceVersion": "1.3",
+      "name": "audiogroup_default",
+      "targets": -1
+    }
+  ],
+  "TextureGroups": [
+    {
+      "resourceType": "GMTextureGroup",
+      "resourceVersion": "1.0",
+      "name": "Default",
+      "autocrop": true,
+      "border": 2,
+      "compresslevel": 0,
+      "groupParent": null,
+      "isScaled": true,
+      "targets": -1
+    }
+  ],
+  "resources": [
+    {
+      "id": {
+        "name": "obj_game",
+        "path": "objects/obj_game/obj_game.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_echoes",
+        "path": "rooms/rm_echoes/rm_echoes.yy"
+      }
+    }
+  ],
+  "defaultScriptType": 1,
+  "templateType": "0",
+  "incompatibleLoader": false,
+  "parentProject": null,
+  "IDEVersion": "2024.11.0.0"
+}
